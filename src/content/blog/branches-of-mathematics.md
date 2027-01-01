@@ -1,7 +1,7 @@
 ---
 title: 'Branches of Mathematics'
 description: 'Learn where each field of mathematics originates from'
-pubDate: 'Dec 28 2026'
+pubDate: '01 Jan 2027'
 ---
 
 I want to show you why a framework matters. It lets you see where the thing you are studying fits in the larger field. Everything in it has an origin, and what you study is not as independent as you might think.
@@ -47,15 +47,15 @@ Algebra  Number  Geometry  Topology  Analysis  Discrete
                      MIXED LAYER
          ┌────────────────┴───────────────┐
     Pure mixes                 Subject-defined fields
-    (none marked)              ★ Probability
-                               ★ Statistics
-                               ★ Optimization
-                               ☆ Numerical analysis
-                          │
-               MATH OF OTHER SUBJECTS
-               ★ Computer science
-               ★ Operations research
-               ☆ Information theory
+                                ★ Probability
+                                ★ Statistics
+                                ★ Optimization
+                                ☆ Numerical analysis
+                        │
+                MATH OF OTHER SUBJECTS
+                ★ Computer science
+                ★ Operations research
+                ☆ Information theory
 
        META: General · History · Math education
 ```
