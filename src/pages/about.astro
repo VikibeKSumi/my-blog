@@ -1,17 +1,24 @@
 ---
 import Layout from '../layouts/BlogPost.astro';
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+
 ---
 
 <!doctype html>
 <html lang="en">
 	<head>
+        <BaseHead title="About" description="Who I am and what I write about" />
 		<title>About</title>
 	</head>
 	<body>
+        <Header /> 
 		<h3>About Me</h3>
 		<p>Who I am and what I write about</p>
 		<p>Hi, I'm Vikibe. I build AI applications, mostly RAG systems and LLM agents.</p>
 		<p>Right now I'm also learning full stack development with React and JavaScript.</p>
 		<p>I use this blog to write down what I learn and what I build.</p>
+        <Footer />
 	</body>
 </html>
